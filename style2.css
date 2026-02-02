@@ -1,0 +1,25 @@
+*{
+    margin:0;
+    font-family:Arial;
+    border:border-box;
+}
+.navbar{
+    height:60px;
+    background-color:pink;
+    color:white;
+    display:flex;
+    align-items:center;
+}
+.nav-logo{
+    height:50px;
+    width:100px;
+}
+.logo{
+    background-image: url("amazon.png");
+    height:50px;
+    width:100px;
+    background-size:cover;
+}
+.nav-logo:hover{
+    border:2px solid white;
+}

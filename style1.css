@@ -1,0 +1,79 @@
+/* div{
+    height:100px;
+    width:100px;
+    background-color:pink;
+    border:2px solid black;
+    transition-property:all;
+    transition-duration:2s;
+    transition-timing-function:steps(3);
+    transition-delay:1s
+    transition: all 2s ease-in 1s;
+    transform:rotate(45deg);
+    position:absolute;
+    left:100px;
+    top:100px;
+    transform: x 180deg;
+    transform:scale(2);
+    transform: scale(2,3);
+    animation-name: colorAnimate;
+    animation-duration: 3s;
+    animation-timing-function: ease-in;
+    animation-delay: 1s;
+    animation-iteration-count:infinite;
+    animation-direction:alternate; 
+} */
+/* @media (width:600px){
+    div{
+        background-color:red;
+    }
+}
+@media (min-width:600px){
+    div{
+        background-color:green;
+    }
+}
+@media (min-width:200px) and  (max-width:300px){
+    div{
+        background-color:red;
+    }
+} */
+ /* div:hover{
+    background-color:red;
+    color:white;
+    font-size:20px;
+    rotate:90deg;
+    transform:translateY(200px);
+    transform:skew(30deg);
+   
+} */
+ div:active{
+    background-color:orange;
+ }
+@keyframes colorAnimate {
+    0%{
+        background-color:pink;
+        left:50px;}
+    50%{
+        background-color:yellow;
+    }
+    100%{
+        background-color: red;
+        left:200px;
+    }
+}
+@keyframes roll{
+    from{
+        transform:rotate(0deg);
+    }
+    to{
+        transform:rotate(360deg);
+    }
+}
+.loader{
+    height:100px;
+    width:100px;
+    border:20px solid blue;
+    border-top:20px solid black;
+    border-radius:50%;
+    animation:roll 3s ease-in 0s infinite normal;
+}
